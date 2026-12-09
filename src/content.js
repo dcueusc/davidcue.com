@@ -14,10 +14,10 @@ export const VISITED = [
 export const HEROES = [
   { name: 'Marcus Aurelius', img: '/img/heroes/aurelius.webp', why: "“Think of yourself as dead. You have lived your life. Now, take what’s left and live it properly.”" },
   { name: 'John F. Kennedy', img: '/img/heroes/jfk.webp', why: "“Ask not what your country can do for you—ask what you can do for your country.”" },
-  { name: 'Steve Jobs', img: '/img/heroes/jobs.webp', why: "I go on a lot of long walks." },
-  { name: 'Theodore Roosevelt', img: '/img/heroes/roosevelt.webp', why: "The strenuous life." },
+  { name: 'Steve Jobs', img: '/img/heroes/jobs.webp', why: "“Everything around you that you call life was made up by people that were no smarter than you and you can change it, you can influence it, you can build your own things that other people can use.”" },
+  { name: 'Theodore Roosevelt', img: '/img/heroes/roosevelt.webp', why: "“Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much, because they live in the gray twilight that knows neither victory nor defeat.”" },
   { name: 'Benjamin Franklin', img: '/img/heroes/franklin.webp', why: "“If you would not be forgotten as soon as you are dead and rotten, either write things worth reading, or do things worth the writing.”" },
-  { name: 'Alex Honnold', img: '/img/heroes/honnold.webp', why: "Fearless." },
+  { name: 'Alex Honnold', img: '/img/heroes/honnold.webp', why: "“It’s not about being fearless. It’s about managing fear.”" },
   { name: 'Tom Brady', img: '/img/heroes/brady.webp', why: "Go Pats." },
 ];
 
